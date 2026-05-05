@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "formik": "^2.4.9",
+    "react-router-dom": "^7.14.2",
+    "yup": "^1.7.1"
+  }
+}
